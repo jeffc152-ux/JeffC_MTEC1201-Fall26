@@ -6,7 +6,7 @@
 
   User Instructions:
   - MENU:
-      * Press [D] to cycle difficulty (CASUAL / STANDARD / NIGHTMARE).
+      * Press [D] to cycle difficulty (EASY / MEDIUM / HARD).
       * Press [ENTER] (or click canvas then press [ENTER]) to initialize.
   - RUNNING:
       * Move MOUSE to steer crosshairs (locks onto nearby nodes).
