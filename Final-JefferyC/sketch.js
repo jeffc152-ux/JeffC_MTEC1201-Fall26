@@ -1,6 +1,6 @@
 /*
   Name: Jeffery Chong
-  Title: SYNAPSE // QUARANTINE (Expanded p5.js Game - Waves & Difficulty)
+  Title: CYBERNETIC CORE DEFENSE (Final Project)
   Goal: Neutralize incoming bio-corruption nodes across survival waves before
         they breach the central biosphere core and push stability to 0%.
 
@@ -32,7 +32,7 @@ let canvasRef = null;
 // Difficulty configuration
 const DIFFICULTIES = [
   {
-    name: "CASUAL",
+    name: "EASY",
     speedMult: 0.8,
     spawnMult: 1.25,
     damageMult: 0.75,
@@ -42,7 +42,7 @@ const DIFFICULTIES = [
     accent: [90, 220, 255]
   },
   {
-    name: "STANDARD",
+    name: "MEDIUM",
     speedMult: 1.0,
     spawnMult: 1.0,
     damageMult: 1.0,
@@ -52,7 +52,7 @@ const DIFFICULTIES = [
     accent: [0, 255, 180]
   },
   {
-    name: "NIGHTMARE",
+    name: "HARD",
     speedMult: 1.32,
     spawnMult: 0.74,
     damageMult: 1.35,
@@ -94,7 +94,7 @@ function focusCanvas() {
 function unlockAudio() {
   if (!soundEnabled) return;
   if (!audioCtx) {
-    let AudioContextClass = window.AudioContext || window.AudioContext;
+    let AudioContextClass = AudioContext || AudioContext;
     if (AudioContextClass) {
       audioCtx = new AudioContextClass();
     }
@@ -336,7 +336,7 @@ function drawMenuState() {
   fill(0, 255, 180);
   textSize(30);
   textAlign(CENTER, CENTER);
-  text("SYNAPSE // QUARANTINE", width / 2, height / 2 - 135);
+  text("CYBERNETIC CORE DEFENSE", width / 2, height / 2 - 135);
 
   fill(90, 190, 255);
   textSize(13);
@@ -500,11 +500,7 @@ function drawVictoryState() {
 
   fill(190, 250, 230);
   textSize(14);
-  text(
-    "Cleared All " + maxWaves + " Waves on " + d.name + "  |  Score: " + score + "  |  Stability: " + ceil(stabilityLevel) + "%",
-    width / 2,
-    height / 2 - 20
-  );
+  text("Cleared All " + maxWaves + " Waves on " + d.name + "  |  Score: " + score + "  |  Stability: " + ceil(stabilityLevel) + "%", width / 2, height / 2 - 20);
 
   fill(255, 255, 255, sin(frameCount * 0.14) * 115 + 140);
   textSize(15);
