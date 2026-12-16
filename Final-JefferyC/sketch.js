@@ -236,7 +236,7 @@ class TelemetryParticle {
 }
 
 function setup() {
-  canvasRef = createCanvas(900, 600);
+  createCanvas(900, 600);
   focusCanvas();
   textFont("Courier Prime");
   resetSystem();
